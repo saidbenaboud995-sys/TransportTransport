@@ -1,0 +1,10 @@
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+android/local.properties
+android/.gradle/
+android/app/google-services.json
